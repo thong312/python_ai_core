@@ -1,0 +1,11 @@
+.env
+.vscode
+__init__.py
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+build/
+data/
